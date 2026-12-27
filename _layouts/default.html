@@ -5,6 +5,7 @@
 <html lang="{{ locale }}">
   {% include head.html %}
   <body>
+    {% if jekyll.environment == "development" %}{% include font-preview.html %}{% endif %}
     {% include page-header.html %}
     <div class="paper">
       <main class="{% if page.layout == 'home' %}welcome{% else %}main-content{% endif %}">

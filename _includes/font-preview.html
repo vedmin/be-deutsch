@@ -1,0 +1,24 @@
+<div class="type-picker" hidden>
+  <span>{{ t.previewFont[locale] }}</span>
+  <button data-face="lora">Lora</button>
+  <button data-face="golos">Golos Text</button>
+  <button data-face="nunito">Nunito</button>
+  <button data-face="original">{{ t.oldFont[locale] }}</button>
+</div>
+<script>
+(() => {
+  if (!['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) return;
+  const picker = document.querySelector('.type-picker');
+  const buttons = picker.querySelectorAll('button');
+  function select(face) {
+    document.body.dataset.face = face;
+    buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.face === face));
+    try { localStorage.setItem('be-deutsch.font', face); } catch {}
+  }
+  let initial = 'lora';
+  try { initial = localStorage.getItem('be-deutsch.font') || initial; } catch {}
+  select(initial);
+  buttons.forEach(b => b.onclick = () => select(b.dataset.face));
+  picker.hidden = false;
+})();
+</script>
