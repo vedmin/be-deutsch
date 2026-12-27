@@ -210,11 +210,3 @@ sendAgain:
   de: Erneut senden
   en: Send again
   ru: Отправить ещё раз
-previewFont:
-  de: Schrift
-  en: Font
-  ru: Шрифт
-oldFont:
-  de: Bisherige Schrift
-  en: Previous
-  ru: Прежний
