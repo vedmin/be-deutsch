@@ -1,47 +1,110 @@
-# Public A1 questionnaire. Accepted answers inferred from German usage.
 - prompt: Wie geht es dir?
-  options: ["Ich bin gut, danke.", "Mir geht es gut, danke.", "Dir geht es gut, danke.", "Ich gehe gut, danke."]
-  accepted: ["Mir geht es gut, danke."]
+  a: Ich bin gut, danke.
+  b: Mir geht es gut, danke.
+  c: Dir geht es gut, danke.
+  d: Ich gehe gut, danke.
+  correct:
+  - b
 - prompt: Wie ist das Wetter heute in Berlin? – Es _________
-  options: [ist Regen, hat Regen, regnet, regnen]
-  accepted: [regnet]
+  a: ist Regen
+  b: hat Regen
+  c: regnet
+  d: regnen
+  correct:
+  - c
 - prompt: Was machst du gerade? – Ich schreibe ______ Brief.
-  options: [das, ein, der, einen]
-  accepted: [einen]
+  a: das
+  b: ein
+  c: der
+  d: einen
+  correct:
+  - d
 - prompt: Ich lese gerne Romane. Und welche Bücher __________ du gerne?
-  options: [lesen, liest, lest, lesest]
-  accepted: [liest]
+  a: lesen
+  b: liest
+  c: lest
+  d: lesest
+  correct:
+  - b
 - prompt: ________ du gerne Schokolade?
-  options: [Isst, Essen, Esst, Esse]
-  accepted: [Isst]
+  a: Isst
+  b: Essen
+  c: Esst
+  d: Esse
+  correct:
+  - a
 - prompt: Sein Auto ist kaputt. Er ___________ morgen mit dem Zug zur Arbeit.
-  options: [fahren, fuhr, fahr, fährt]
-  accepted: [fährt]
+  a: fahren
+  b: fuhr
+  c: fahr
+  d: fährt
+  correct:
+  - d
 - prompt: Mario kommt aus der Türkei. Und ________ kommt seine Frau?
-  options: [wo, wann, woher, aus wo]
-  accepted: [woher]
+  a: wo
+  b: wann
+  c: woher
+  d: aus wo
+  correct:
+  - c
 - prompt: Morgens trinke ich gerne einen Kaffee. Und was ________ Sie gerne morgens?
-  options: [trink, trinken, trinke, trinkst]
-  accepted: [trinken]
+  a: trink
+  b: trinken
+  c: trinke
+  d: trinkst
+  correct:
+  - b
 - prompt: Wann kommt deine Mutter zum Besuch? _______
-  options: [Am Sonntag, In Sonntag, Bis Sonntag, Um Sontag]
-  accepted: [Am Sonntag]
+  a: Am Sonntag
+  b: In Sonntag
+  c: Bis Sonntag
+  d: Um Sontag
+  correct:
+  - a
 - prompt: Gehst du heute einkaufen? – Nein, heute habe ich ___________ Zeit.
-  options: [viel, keine, nicht, genug]
-  accepted: [keine]
+  a: viel
+  b: keine
+  c: nicht
+  d: genug
+  correct:
+  - b
 - prompt: Wann beginnt der Unterricht? – Der Unterricht beginnt ______ 9 Uhr.
-  options: [in, am, um, gegen]
-  accepted: [um, gegen]
-  note: timeNote
+  a: in
+  b: am
+  c: um
+  d: gegen
+  correct:
+  - c
+  - d
+  explanation:
+    de: "„Um 9 Uhr“ nennt die genaue Uhrzeit, „gegen 9 Uhr“ die ungefähre. Beides ist hier möglich."
+    en: "“Um 9 Uhr” means at nine and “gegen 9 Uhr” means around nine. Both work here."
+    ru: "«Um 9 Uhr» означает «в девять», а «gegen 9 Uhr» — «около девяти». Здесь подходят оба варианта."
 - prompt: _________ ist das Zimmer? – Es ist klein, aber sehr hell.
-  options: [Wo, Wie, Was, Woher]
-  accepted: [Wie]
+  a: Wo
+  b: Wie
+  c: Was
+  d: Woher
+  correct:
+  - b
 - prompt: Wann _________ ihr heute zu uns kommen?
-  options: [können, kann, könnt, kannst]
-  accepted: [könnt]
+  a: können
+  b: kann
+  c: könnt
+  d: kannst
+  correct:
+  - c
 - prompt: Die Mutter gibt ___________ ein Spielzeug.
-  options: [dem Kind, das Kind, ein Kind, Kind]
-  accepted: [dem Kind]
+  a: dem Kind
+  b: das Kind
+  c: ein Kind
+  d: Kind
+  correct:
+  - a
 - prompt: Mit wem gehst du morgen tanzen? Mit Thomas? – Ja, ich gehe mit _________.
-  options: [er, ihm, ihn, uns]
-  accepted: [ihm]
+  a: er
+  b: ihm
+  c: ihn
+  d: uns
+  correct:
+  - b

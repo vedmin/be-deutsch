@@ -142,10 +142,6 @@ solution:
   de: Lösung
   en: Correct answer
   ru: Правильный ответ
-timeNote:
-  de: „Um 9 Uhr“ nennt die genaue Uhrzeit, „gegen 9 Uhr“ die ungefähre. Beides ist hier möglich.
-  en: “Um 9 Uhr” means at nine and “gegen 9 Uhr” means around nine. Both work here.
-  ru: «Um 9 Uhr» означает «в девять», а «gegen 9 Uhr» — «около девяти». Здесь подходят оба варианта.
 enableScript:
   de: Bitte aktiviere JavaScript für diesen Test.
   en: Please enable JavaScript to take the test.

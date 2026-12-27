@@ -1,0 +1,43 @@
+content:
+  - name: a1
+    label: Тест A1
+    type: file
+    path: _data/a1.yml
+    format: yaml
+    list:
+      min: 1
+      collapsible:
+        collapsed: true
+        summary: "{index}. {prompt}"
+    fields:
+      - name: prompt
+        label: Вопрос на немецком
+        type: text
+        required: true
+        description: Для пропуска в предложении используйте ______.
+      - {name: a, label: Ответ A, type: string, required: true}
+      - {name: b, label: Ответ B, type: string, required: true}
+      - {name: c, label: Ответ C, type: string, required: true}
+      - {name: d, label: Ответ D, type: string, required: true}
+      - name: correct
+        label: Правильные ответы
+        type: select
+        required: true
+        description: Выберите одну или несколько букв. Ученик получит балл за любой из отмеченных вариантов.
+        options:
+          multiple: true
+          min: 1
+          values:
+            - {value: a, label: A}
+            - {value: b, label: B}
+            - {value: c, label: C}
+            - {value: d, label: D}
+      - name: explanation
+        label: Пояснение после теста
+        type: object
+        collapsible:
+          collapsed: true
+        fields:
+          - {name: ru, label: Русский, type: text}
+          - {name: de, label: Deutsch, type: text}
+          - {name: en, label: English, type: text}
