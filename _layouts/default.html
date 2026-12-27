@@ -1,18 +1,16 @@
 <!DOCTYPE html>
-<html lang="{{ site.locale }}">
-  
+{% assign locale = page.lang | default: 'de' %}
+{% assign root = site.data.languages[locale].url_part | default: '/' | relative_url %}
+{% assign t = site.data.translations %}
+<html lang="{{ locale }}">
   {% include head.html %}
-
   <body>
-    {% include page-header.html %}
-
-    <section class="main-content">
-      
-      {{ content }}
-
+    <div class="paper">
+      {% include page-header.html %}
+      <main class="{% if page.layout == 'home' %}welcome{% else %}main-content{% endif %}">
+        {{ content }}
+      </main>
       {% include page-footer.html %}
-
-    </section>
-
+    </div>
   </body>
 </html>

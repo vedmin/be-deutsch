@@ -452,3 +452,206 @@ div.btn-group {
   width: inherit;
   display: inline-block;
 }
+// Notebook layout
+$ink: #122e49;
+$green: #007863;
+$rule: #dce7ec;
+body {
+  background-color: #f5fafc;
+  background-image: linear-gradient(to right,$rule 1px,transparent 1px),linear-gradient(to bottom,$rule 1px,transparent 1px);
+  font-family: "Avenir Next","Helvetica Neue",Arial,sans-serif;
+  color: $ink;
+}
+.paper {
+  width: 90%;
+  max-width: 1160px;
+  min-height: 100vh;
+  margin: auto;
+  background: white;
+  border-inline: 1px solid $rule;
+  display: flex;
+  flex-direction: column;
+  --pad: 5.5%;
+}
+.paper :focus-visible { outline: 3px solid #1976be; outline-offset: 4px; }
+.mast, .mast nav, .brand, .languages summary, .choices, .school-footer, .school-footer div {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.mast, .school-footer {
+  justify-content: space-between;
+  padding: 21px var(--pad);
+  font-size: 15px;
+  font-weight: 600;
+  a { color: inherit; }
+  a:hover { color: $green; }
+}
+.mast { border-bottom: 1px solid $rule; }
+.mast nav { margin: auto; }
+.brand {
+  gap: 9px;
+  font-size: 26px;
+  letter-spacing: -.7px;
+  font-weight: 700;
+  span span { color: $green; }
+  &:hover { text-decoration: none; }
+}
+.languages {
+  position: relative;
+  summary {
+    cursor: pointer;
+    gap: 6px;
+    &::-webkit-details-marker { display:none; }
+    &::after { content: ""; width:7px; height:7px; border:solid currentColor; border-width:0 1.6px 1.6px 0; transform:translateY(-2px) rotate(45deg); }
+  }
+  div {
+    position: absolute;
+    top: 135%;
+    right: 0;
+    background: white;
+    padding: 6px;
+    border: 1px solid $rule;
+    border-radius: 10px;
+    box-shadow: 0 6px 22px #122e4914;
+    z-index: 1;
+  }
+  a { display: block; padding: 8px 18px; }
+}
+.paper .action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: white;
+  background: $green;
+  border: 1.5px solid $green;
+  padding: 10px 21px;
+  border-radius: 9px;
+  font-weight: 600;
+  &.secondary { background: white; color:$green; }
+  &:hover { text-decoration: none; color:white; background:#005948; }
+  span { font: 24px/1 Arial; }
+}
+.hero {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  align-items: center;
+  padding: 5% 0 5% var(--pad);
+  img { width:100%; height:auto; }
+  h1 {
+    font-size: clamp(40px,4.95vw,64px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -.035em;
+    margin: 0;
+    span { position:relative; }
+    span::after {
+      content:"";
+      position:absolute;
+      left:0; right:0; bottom:-.1em; height:.15em;
+      background:#ffca39;
+      clip-path:polygon(0 53%,25% 14%,60% 0,93% 25%,100% 63%,65% 58%,20% 85%,1% 100%);
+    }
+  }
+  p { color:#41596b; font-size:clamp(17px,1.55vw,20px); max-width: 22em; line-height:1.55; margin: 1.65em 5% 1.45em 0; }
+}
+.choices { gap:14px; flex-wrap:wrap; }
+.choices .action { min-height:52px; font-size:17px; }
+.welcome .placement { margin:0 var(--pad); border-top: 1px solid $rule; padding: 4% 0 6%; }
+.placement {
+  h2 { font-size:clamp(26px,3vw,36px); letter-spacing:-.035em; font-weight: 700; }
+  p { color:#496073; font-size:18px; }
+}
+.levels {
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:14px;
+  margin-top:26px;
+  a {
+    display:grid;
+    grid-template-columns:1fr auto;
+    align-items:center;
+    padding:17px 11%;
+    border-radius:12px;
+    border:1px solid var(--edge);
+    background:var(--wash);
+    color:var(--tone);
+    --tone:#007660; --wash:#edfaf4; --edge:#bce6d6;
+    &:nth-child(n+3) { --tone:#925a00; --wash:#fff8df; --edge:#f4df9c; }
+    &:last-child { --tone:#b44535; --wash:#fff1ed; --edge:#f8cdc3; }
+    &:hover { border-color:currentColor; text-decoration:none; transform:translateY(-2px); }
+  }
+  strong { font-size:32px; font-weight: 700; letter-spacing:-1px; }
+  span:last-child { grid-column:1/-1; color:$ink; font-size:15px; font-weight:500; }
+}
+.meter {
+  display:flex;
+  align-items:flex-end;
+  gap:3px;
+  i { width:4px; background:currentColor; border-radius:2px; opacity:.2; }
+  @for $i from 1 through 5 { i:nth-child(#{$i}) { height:4px + 4px * $i; } }
+  .filled { opacity:1; }
+}
+.paper .main-content {
+  width:100%; padding: 5% var(--pad);
+  color:#354f64;
+  line-height:1.65;
+  h1,h2,h3 { color:$ink; font-weight: 700; letter-spacing:-.03em; }
+  h1 { margin-top:0; }
+  iframe { max-width:100%; border:0; }
+}
+.school-footer {
+  margin-top:auto;
+  border-top:1px solid $rule;
+  color:#486075;
+  font-size:14px;
+  font-weight:500;
+  flex-wrap:wrap;
+  padding-block:30px;
+  div { flex-wrap:wrap; gap:16px; }
+}
+@media (max-width:1120px) {
+  .paper { --pad:4%; }
+  .mast,.mast nav { gap:14px; font-size:14px; }
+  .choices .action { padding:9px 14px; font-size:15px; }
+  .levels { gap:9px; }
+  .levels a { padding:12px; }
+}
+@media (max-width:980px) {
+  .mast { flex-wrap:wrap; }
+  .mast nav { order:4; width:100%; justify-content:center; gap:5%; }
+  .languages { margin-left:auto; }
+  .levels { grid-template-columns:repeat(auto-fit,minmax(125px,1fr)); }
+  .hero { grid-template-columns:53% 47%; }
+  .choices { gap:8px; }
+  .choices .action { padding:9px 10px; min-height:44px; }
+}
+@media (max-width:760px) {
+  .paper { width:94%; --pad:5%; }
+  .mast { padding-block:14px; gap:14px 10px; }
+  .mast nav { font-size:clamp(11px,3vw,14px); gap:8px; justify-content:space-between; }
+  .brand { font-size:19px; gap:4px; }
+  .brand svg { width:26px; height:28px; }
+  .mast .action { font-size:12px; padding:7px 9px; }
+  .languages summary { font-size:12px; }
+  .languages svg { display:none; }
+  .hero { display:flex; flex-direction:column; padding:9% 0 6%; text-align:center; }
+  .hero div { max-width:100%; }
+  .hero h1 { font-size:clamp(34px,9vw,50px); }
+  .hero p { margin:24px auto 20px; padding:0 5%; }
+  .choices { justify-content:center; }
+  .choices .action { font-size:14px; gap:6px; }
+  .hero img { margin-top:26px; max-width:420px; }
+  .welcome .placement { padding:8% 0; }
+  .placement p { font-size:16px; }
+  .levels { grid-template-columns:1fr; margin-top:16px; }
+  .levels a { grid-template-columns:50px 1fr auto; padding:10px 16px; }
+  .levels strong { font-size:24px; }
+  .levels span:last-child { grid-column:2; grid-row:1; }
+  .school-footer { gap:16px; font-size:13px; }
+}
+@media (max-width:380px) {
+  .brand svg { display:none; }
+  .mast nav { flex-wrap:wrap; justify-content:center; }
+}

@@ -1,0 +1,24 @@
+{% assign locale = page.lang %}
+{% assign t = site.data.translations %}
+{% assign root = site.data.languages[locale].url_part | default: '/' | relative_url %}
+<section class="placement">
+  {% if page.layout == 'home' %}
+    <h2>{{ t.levelHeading[locale] }}</h2>
+  {% else %}
+    <h1>{{ t.levelHeading[locale] }}</h1>
+  {% endif %}
+  <p>{{ t.levelGuide[locale] }}</p>
+  <div class="levels">
+    {% assign codes = 'A1 A2 B1 B2 C1' | split: ' ' %}
+    {% for code in codes %}
+      {% assign step = forloop.index %}
+      <a href="{{ root }}Deutschtest/{{ code }}_Deutschtest/">
+        <strong>{{ code }}</strong>
+        <span class="meter" aria-hidden="true">
+          {% for n in (1..5) %}<i {% if n <= step %}class="filled"{% endif %}></i>{% endfor %}
+        </span>
+        <span>{{ t.levels[locale][forloop.index0] }}</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>

@@ -30,3 +30,47 @@ and:
   en: "and"
   de: "und"
   ru: "и"
+courses:
+  de: Kurse
+  en: Courses
+  ru: Курсы
+test:
+  de: Deutschtest
+  en: German test
+  ru: Тест на уровень
+signup:
+  de: Anmeldung
+  en: Sign up
+  ru: Записаться
+headline:
+  de: Deutsch lernen
+  en: Learn German
+  ru: Немецкий
+secondLine:
+  de: von zu Hause
+  en: from home
+  ru: онлайн
+intro:
+  de: Lerne Deutsch in der Gruppe oder im Einzelunterricht. Online, von A1 bis C1.
+  en: Join a group or take one-to-one German lessons online, from A1 to C1.
+  ru: Занимайтесь в группе или индивидуально из любой точки мира. Уровни от A1 до C1.
+choose:
+  de: Kurs finden
+  en: Find a course
+  ru: Подобрать курс
+checkLevel:
+  de: Niveau testen
+  en: Check my level
+  ru: Пройти тест
+levelHeading:
+  de: Wie gut ist dein Deutsch?
+  en: How good is your German?
+  ru: Какой у вас уровень немецкого?
+levelGuide:
+  de: Wähle ein Niveau und starte den passenden Einstufungstest.
+  en: Choose a level to start your placement test.
+  ru: Выберите уровень, чтобы начать тест.
+levels:
+  de: [Einstieg, Grundlagen, Mittelstufe, Oberstufe, Fortgeschritten]
+  en: [Beginner, Elementary, Intermediate, Upper intermediate, Advanced]
+  ru: [Начальный, Базовый, Средний, Выше среднего, Продвинутый]

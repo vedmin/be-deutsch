@@ -9,7 +9,7 @@ de:
   url_part: 
   #icon: 🇩🇪
 ru:
-  label: Russian
+  label: Русский
   icon: <img src="/assets/images/flag-russia.png" alt="telegram icon" style="width:24px;height:24px;">
   url_part: /ru/
   #icon: 🇷🇺

@@ -1,4 +1,21 @@
 ---
 layout: default
 ---
-{{ content }}
+{% assign locale = page.lang %}
+{% assign t = site.data.translations %}
+{% assign root = site.data.languages[locale].url_part | default: '/' | relative_url %}
+<section class="hero">
+  <div>
+    <h1>{{ t.headline[locale] }}<br><span>{{ t.secondLine[locale] }}</span></h1>
+    <p>{{ t.intro[locale] }}</p>
+    <div class="choices">
+      <a class="action" href="{{ root }}Kurse/">{{ t.choose[locale] }} <span aria-hidden="true">→</span></a>
+      <a class="action secondary" href="{{ root }}Deutschtest/">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M8 5H4v17h16V5h-4M8 3h8v4H8zM8 14l3 3 5-6"/></svg>
+        {{ t.checkLevel[locale] }}
+      </a>
+    </div>
+  </div>
+  <img src="{{ '/assets/images/berlin.jpg' | relative_url }}" width="1448" height="1086" alt="">
+</section>
+{% include levels.html %}
