@@ -1,0 +1,2 @@
+# Set to the deployed Google Apps Script /exec URL to enable collection.
+endpoint: ""

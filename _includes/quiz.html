@@ -3,12 +3,21 @@
 {% assign questions = site.data[page.quiz] %}
 {% assign base = site.data.languages[lang].url_part | default: '/' | relative_url %}
 {% assign level = page.quiz | upcase %}
-<section class="quiz" data-level="{{ page.quiz }}">
+{% assign endpoint = site.data.collection.endpoint %}
+<section data-endpoint="{{ endpoint | escape }}" class="quiz" data-level="{{ page.quiz }}">
   <h1>{{ text.quizTitle[lang] | replace: "LEVEL", level }}</h1>
   <noscript>{{ text.enableScript[lang] }}</noscript>
   <div id="attempt" hidden>
     <p>{{ text.quizInstructions[lang] }}</p>
-    {% if page.quiz == 'a2' or page.quiz == 'b1' or page.quiz == 'b2' %}
+    {% if endpoint.size > 0 %}
+      <div id="identity">
+        <label for="nickname">{{ text.studentName[lang] }}</label>
+        <input id="nickname" type="text" maxlength="60" required autocomplete="name">
+        <label for="student-email">{{ text.studentEmail[lang] }}</label>
+        <input id="student-email" type="email" required maxlength="254" autocomplete="email" pattern=".+@.+[.].+" aria-describedby="send-notice">
+        <small id="send-notice">{{ text.sendNotice[lang] }}</small>
+      </div>
+    {% elsif page.quiz == 'a2' or page.quiz == 'b1' or page.quiz == 'b2' %}
       <div id="identity">
         <label for="nickname">{{ text.nickname[lang] }}</label>
         <input id="nickname" type="text" maxlength="60" required autocomplete="off" aria-describedby="local-only">
@@ -49,6 +58,10 @@
       <button type="button" class="action secondary" id="retry">{{ text.retry[lang] }}</button>
       <a class="action" href="{{ base }}Kurse/">{{ text.choose[lang] }}</a>
     </div>
+    {% if endpoint.size > 0 %}
+      <p role="status" id="delivery" data-pending="{{ text.sendPending[lang] }}" data-sent="{{ text.sendDone[lang] }}" data-failed="{{ text.sendFailed[lang] }}"></p>
+      <button class="action secondary" type="button" hidden id="resend">{{ text.sendAgain[lang] }}</button>
+    {% endif %}
     <h3>{{ text.review[lang] }}</h3>
     <ol>
       {% for item in questions %}

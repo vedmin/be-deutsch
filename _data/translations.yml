@@ -182,3 +182,31 @@ visitNote:
   de: „Auf Ihren Besuch“ betont die Vorfreude, „über Ihren Besuch“ die Freude über den Besuch selbst.
   en: “Auf Ihren Besuch” refers to looking forward to the visit, “über Ihren Besuch” to being glad about the visit itself.
   ru: «Auf Ihren Besuch» означает, что визита ждали с радостью. «Über Ihren Besuch» выражает радость по поводу самого визита.
+studentName:
+  de: Name
+  en: Name
+  ru: Имя
+studentEmail:
+  de: E-Mail
+  en: Email
+  ru: Электронная почта
+sendNotice:
+  de: Wenn du den Test abschließt, werden dein Name, deine E-Mail-Adresse, Antworten und Punkte für die Sprachschule in Google Sheets gespeichert.
+  en: When you finish, your name, email, answers and score will be shared with the school using Google Sheets.
+  ru: После завершения теста школа получит ваше имя, почту, ответы и баллы. Результат и ошибки сохранятся в Google Sheets.
+sendPending:
+  de: Dein Ergebnis wird gesendet …
+  en: Sending your result…
+  ru: Отправляем результат школе…
+sendDone:
+  de: Die Schule hat dein Ergebnis erhalten.
+  en: The school has received your result.
+  ru: Школа получила результат.
+sendFailed:
+  de: Die Speicherung wurde nicht bestätigt. Bitte versuche es erneut.
+  en: We couldn’t confirm delivery. Please try again.
+  ru: Не удалось подтвердить запись результата. Попробуйте отправить его ещё раз.
+sendAgain:
+  de: Erneut senden
+  en: Send again
+  ru: Отправить ещё раз
