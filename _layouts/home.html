@@ -6,8 +6,8 @@ layout: default
 {% assign root = site.data.languages[locale].url_part | default: '/' | relative_url %}
 <section class="hero">
   <div>
-    <h1>{{ t.headline[locale] }}<br><span>{{ t.secondLine[locale] }}</span></h1>
-    <p>{{ t.intro[locale] }}</p>
+    <h1>{{ t.greeting[locale] }}</h1>
+    <p>{{ t.intro[locale] }} {{ t.invitation[locale] }}</p>
     <div class="choices">
       <a class="action" href="{{ root }}Kurse/">{{ t.choose[locale] }} <span aria-hidden="true">→</span></a>
       <a class="action secondary" href="{{ root }}Deutschtest/">

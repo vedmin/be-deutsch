@@ -74,3 +74,19 @@ levels:
   de: [Einstieg, Grundlagen, Mittelstufe, Oberstufe, Fortgeschritten]
   en: [Beginner, Elementary, Intermediate, Upper intermediate, Advanced]
   ru: [Начальный, Базовый, Средний, Выше среднего, Продвинутый]
+home:
+  de: Startseite
+  en: Home
+  ru: Главная
+tagline:
+  de: Deine Online-Sprachschule für Deutsch
+  en: Your online German language school
+  ru: Ваша онлайн-школа немецкого языка
+greeting:
+  de: Herzlich willkommen!
+  en: Welcome to Be-deutsch.de!
+  ru: Добро пожаловать!
+invitation:
+  de: Erzähl uns, wofür du Deutsch brauchst. Wir helfen dir, den passenden Kurs zu finden.
+  en: Tell us what you want to use German for. We’ll help you find a course that fits.
+  ru: Расскажите, для чего вам нужен немецкий, и мы поможем выбрать подходящий курс.

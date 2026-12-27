@@ -5,8 +5,8 @@
 <html lang="{{ locale }}">
   {% include head.html %}
   <body>
+    {% include page-header.html %}
     <div class="paper">
-      {% include page-header.html %}
       <main class="{% if page.layout == 'home' %}welcome{% else %}main-content{% endif %}">
         {{ content }}
       </main>
