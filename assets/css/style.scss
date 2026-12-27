@@ -715,7 +715,7 @@ body {
   font-family:"Nunito"; font-weight:200 1000; font-display:swap;
   src:url("../fonts/Nunito.ttf") format("truetype");
 }
-body:not([data-face="original"]) {
+body[data-face]:not([data-face="original"]) {
   font-family:"Golos Text",Arial,sans-serif;
   --display-face:"Lora",Georgia,serif;
   --display-weight:600;

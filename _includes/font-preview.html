@@ -15,7 +15,7 @@
     buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.face === face));
     try { localStorage.setItem('be-deutsch.font', face); } catch {}
   }
-  let initial = 'lora';
+  let initial = 'original';
   try { initial = localStorage.getItem('be-deutsch.font') || initial; } catch {}
   select(initial);
   buttons.forEach(b => b.onclick = () => select(b.dataset.face));
