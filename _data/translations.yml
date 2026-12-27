@@ -90,3 +90,63 @@ invitation:
   de: Erzähl uns, wofür du Deutsch brauchst. Wir helfen dir, den passenden Kurs zu finden.
   en: Tell us what you want to use German for. We’ll help you find a course that fits.
   ru: Расскажите, для чего вам нужен немецкий, и мы поможем выбрать подходящий курс.
+quizTitle:
+  de: Deutschtest A1
+  en: A1 German test
+  ru: Тест по немецкому A1
+quizInstructions:
+  de: Wähle eine Antwort pro Frage. Am Ende siehst du deine Punkte und die Lösungen.
+  en: Choose one answer per question. You’ll see your score and the answers at the end.
+  ru: Выберите один ответ на каждый вопрос. В конце вы увидите свой результат и разбор ответов.
+question:
+  de: Frage
+  en: Question
+  ru: Вопрос
+outOf:
+  de: von
+  en: of
+  ru: из
+previous:
+  de: Zurück
+  en: Back
+  ru: Назад
+next:
+  de: Weiter
+  en: Next
+  ru: Далее
+finish:
+  de: Ergebnis anzeigen
+  en: See results
+  ru: Узнать результат
+score:
+  de: Richtige Antworten
+  en: Correct answers
+  ru: Правильные ответы
+retry:
+  de: Erneut versuchen
+  en: Try again
+  ru: Пройти заново
+review:
+  de: Deine Antworten
+  en: Your answers
+  ru: Разбор ответов
+correct:
+  de: Richtig
+  en: Correct
+  ru: Верно
+incorrect:
+  de: Falsch
+  en: Incorrect
+  ru: Ошибка
+solution:
+  de: Lösung
+  en: Correct answer
+  ru: Правильный ответ
+timeNote:
+  de: „Um 9 Uhr“ nennt die genaue Uhrzeit, „gegen 9 Uhr“ die ungefähre. Beides ist hier möglich.
+  en: “Um 9 Uhr” means at nine and “gegen 9 Uhr” means around nine. Both work here.
+  ru: «Um 9 Uhr» означает «в девять», а «gegen 9 Uhr» — «около девяти». Здесь подходят оба варианта.
+enableScript:
+  de: Bitte aktiviere JavaScript für diesen Test.
+  en: Please enable JavaScript to take the test.
+  ru: Включите JavaScript в браузере, чтобы пройти тест.

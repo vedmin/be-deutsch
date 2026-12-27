@@ -1,0 +1,47 @@
+# Public A1 questionnaire. Accepted answers inferred from German usage.
+- prompt: Wie geht es dir?
+  options: ["Ich bin gut, danke.", "Mir geht es gut, danke.", "Dir geht es gut, danke.", "Ich gehe gut, danke."]
+  accepted: ["Mir geht es gut, danke."]
+- prompt: Wie ist das Wetter heute in Berlin? – Es _________
+  options: [ist Regen, hat Regen, regnet, regnen]
+  accepted: [regnet]
+- prompt: Was machst du gerade? – Ich schreibe ______ Brief.
+  options: [das, ein, der, einen]
+  accepted: [einen]
+- prompt: Ich lese gerne Romane. Und welche Bücher __________ du gerne?
+  options: [lesen, liest, lest, lesest]
+  accepted: [liest]
+- prompt: ________ du gerne Schokolade?
+  options: [Isst, Essen, Esst, Esse]
+  accepted: [Isst]
+- prompt: Sein Auto ist kaputt. Er ___________ morgen mit dem Zug zur Arbeit.
+  options: [fahren, fuhr, fahr, fährt]
+  accepted: [fährt]
+- prompt: Mario kommt aus der Türkei. Und ________ kommt seine Frau?
+  options: [wo, wann, woher, aus wo]
+  accepted: [woher]
+- prompt: Morgens trinke ich gerne einen Kaffee. Und was ________ Sie gerne morgens?
+  options: [trink, trinken, trinke, trinkst]
+  accepted: [trinken]
+- prompt: Wann kommt deine Mutter zum Besuch? _______
+  options: [Am Sonntag, In Sonntag, Bis Sonntag, Um Sontag]
+  accepted: [Am Sonntag]
+- prompt: Gehst du heute einkaufen? – Nein, heute habe ich ___________ Zeit.
+  options: [viel, keine, nicht, genug]
+  accepted: [keine]
+- prompt: Wann beginnt der Unterricht? – Der Unterricht beginnt ______ 9 Uhr.
+  options: [in, am, um, gegen]
+  accepted: [um, gegen]
+  note: timeNote
+- prompt: _________ ist das Zimmer? – Es ist klein, aber sehr hell.
+  options: [Wo, Wie, Was, Woher]
+  accepted: [Wie]
+- prompt: Wann _________ ihr heute zu uns kommen?
+  options: [können, kann, könnt, kannst]
+  accepted: [könnt]
+- prompt: Die Mutter gibt ___________ ein Spielzeug.
+  options: [dem Kind, das Kind, ein Kind, Kind]
+  accepted: [dem Kind]
+- prompt: Mit wem gehst du morgen tanzen? Mit Thomas? – Ja, ich gehe mit _________.
+  options: [er, ihm, ihn, uns]
+  accepted: [ihm]

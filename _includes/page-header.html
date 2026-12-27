@@ -8,7 +8,7 @@
   </svg>
   <div class="languages" aria-label="{{ t.selectWebsiteLang[locale] }}">
     {% for language in site.data.languages %}
-      <a lang="{{ language[0] }}" aria-label="{{ language[1].label }}" href="{{ language[1].url_part | default: '/' | relative_url }}" {% if language[0] == locale %}aria-current="true"{% endif %}>{{ language[0] | upcase }}</a>
+      <a lang="{{ language[0] }}" aria-label="{{ language[1].label }}" href="{{ language[1].url_part | default: '/' | append: page.quiz_path | relative_url }}" {% if language[0] == locale %}aria-current="true"{% endif %}>{{ language[0] | upcase }}</a>
     {% endfor %}
   </div>
   <a class="brand" href="{{ root }}">Be-deutsch.de</a>

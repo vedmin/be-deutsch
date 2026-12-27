@@ -631,3 +631,52 @@ body {
   .levels span:last-child { grid-column:2; grid-row:1; }
   .school-footer { gap:16px; font-size:13px; }
 }
+
+// A1 placement test
+.quiz {
+  max-width:760px;
+  margin:auto;
+  color:$ink;
+  [hidden] { display:none !important; }
+  h1 { font-size:clamp(26px,3vw,36px); color:$green; margin-bottom:8px; }
+  p { color:#53687a; font-size:16px; }
+  .quiz-position, h2 { scroll-margin-top:24px; }
+  [tabindex="-1"]:focus { outline:none; }
+  .quiz-position { font-size:16px; color:#146975; font-weight:600; margin-top:26px; }
+  .quiz-track {
+    display:flex; gap:5px; margin:9px 0 28px;
+    i { flex:1; height:6px; border-radius:4px; background:#dfe9ed; }
+    .done { background:$green; }
+    .current { background:#19669b; }
+  }
+  fieldset { border:0; margin:0; padding:0; }
+  legend { color:$ink; font-size:clamp(21px,2.1vw,27px); font-weight:600; line-height:1.35; margin-bottom:20px; }
+  .answers { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+  label {
+    display:flex; align-items:center; gap:14px; cursor:pointer;
+    margin:0; padding:15px 18px; border:1px solid #becfd8; border-radius:9px;
+    &:hover { border-color:$green; }
+    &:has(:checked) { background:#edf9f4; border-color:$green; box-shadow:inset 0 0 0 1px $green; }
+    input { width:20px; height:20px; flex:none; accent-color:$green; }
+  }
+  .quiz-actions { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin-top:26px; }
+  .action { font-size:16px; border-radius:7px; padding:10px 24px; }
+  .action:disabled { background:#e9eef1; color:#526575; border-color:#e9eef1; cursor:default; }
+  h2 { font-size:24px; strong { color:$green; } }
+  h3 { font-size:22px; }
+  ol { padding-left:1.5em; }
+  li { border-top:1px solid $rule; padding:18px 0; }
+  li div { margin-top:5px; }
+  li b { margin-right:12px; }
+  .right { color:$green; }
+  b.wrong { color:#ae3a28; }
+  .correct .wrong, li:not(.correct) .right { display:none; }
+  @media (max-width:760px) {
+    .answers { grid-template-columns:1fr; gap:9px; }
+    label { padding:11px 13px; }
+    .action { padding:10px 12px; font-size:14px; }
+    .quiz-position { margin-top:18px; }
+    .quiz-track { margin-bottom:18px; }
+    .quiz-actions { margin-top:18px; }
+  }
+}

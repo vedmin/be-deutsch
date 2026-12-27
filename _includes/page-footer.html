@@ -11,7 +11,7 @@
   <div>
     {% for language in site.data.languages %}
       {% unless language[0] == locale %}
-        <a lang="{{ language[0] }}" href="{{ language[1].url_part | default: '/' | relative_url }}">{{ language[1].label }}</a>
+        <a lang="{{ language[0] }}" href="{{ language[1].url_part | default: '/' | append: page.quiz_path | relative_url }}">{{ language[1].label }}</a>
       {% endunless %}
     {% endfor %}
   </div>
