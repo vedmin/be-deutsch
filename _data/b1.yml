@@ -1,0 +1,77 @@
+# One point per item. Answers inferred from German usage, not exported from Google.
+- prompt: "Meine Großeltern wohnen in der Wohnung mit ______ Terrasse."
+  options: ["ein großes", "einer großer", "einer großen", "eine große"]
+  accepted: ["einer großen"]
+- prompt: "Er hat sofort ______ meinen Brief geantwortet."
+  options: ["auf", "für", "an", "mit"]
+  accepted: ["auf"]
+- prompt: "Er fühlt sich krank. ______ ist er zu Hause geblieben."
+  options: ["Da", "Trotzdem", "Deshalb", "Aufgrund"]
+  accepted: ["Deshalb"]
+- prompt: "Während ______ Frühstücks liest er eine Zeitung."
+  options: ["der", "des", "dem", "die"]
+  accepted: ["des"]
+- prompt: "______ ich 16 Jahre alt war, kam ich nach Deutschland."
+  options: ["Wenn", "Wann", "Als", "Nach"]
+  accepted: ["Als"]
+- prompt: "Er besucht einen Sprachkurs, ______ seine Sprachkenntnisse zu vertiefen."
+  options: ["damit", "um", "für", "da"]
+  accepted: ["um"]
+- prompt: "Mein Bruder handelt mit ______ Teppichen."
+  options: ["handgemachte", "handgemachten", "handgemachter", "handgemacht"]
+  accepted: ["handgemachten"]
+- prompt: "Ich gehe ins Fitnessstudio, ______ ich abnehmen möchte."
+  options: ["damit", "weil", "denn", "dass"]
+  accepted: ["weil"]
+- prompt: "Nachdem Alex die Hausaufgaben ______, spielt er Fußball."
+  options: ["gemacht hatte", "macht", "gemacht hat", "gemacht werden"]
+  accepted: ["gemacht hat"]
+- prompt: "Elbrus ist ______ Berg in Europa."
+  options: ["die höchste", "der höchste", "höchste", "am höchsten"]
+  accepted: ["der höchste"]
+- prompt: "Er ist sehr ______. Wir können uns immer auf seine Hilfe verlassen."
+  options: ["bedenklich", "zuverlässig", "hochmütig", "anspruchsvoll"]
+  accepted: ["zuverlässig"]
+- prompt: "Sie möchte Französisch lernen; ______ geht sie nach Paris."
+  options: ["denn", "deshalb", "da", "doch"]
+  accepted: ["deshalb"]
+- prompt: "Rufen Sie unsere Praxis ______ der Sprechstunde an."
+  options: ["um", "innerhalb", "gegen", "außer"]
+  accepted: ["innerhalb"]
+- prompt: "Man muss alle Veranstaltungen besuchen. Es gibt eine ______."
+  options: ["Klausurphase", "Stundenplan", "Anwesenheitspflicht", "Einstufungstest"]
+  accepted: ["Anwesenheitspflicht"]
+- prompt: "Geht ihr dieses Jahr auch mit auf den Betriebsausflug? – Klar, ______ freuen wir uns alle."
+  options: ["worauf", "darauf", "an den", "daran"]
+  accepted: ["darauf"]
+- prompt: "Auf wen wartest du? Auf deinen Freund? – Ja, ich warte auf ______."
+  options: ["ihn", "er", "ihm", "Sie"]
+  accepted: ["ihn"]
+- prompt: "Darf ich Sie ______ Kaffee einladen?"
+  options: ["auf einen", "mit einem", "zu einem", "zu einer"]
+  accepted: ["auf einen", "zu einem"]
+  note: coffeeNote
+- prompt: "Welcher Satz ist korrekt?"
+  options: ["Sie erhalten die Rechnung, die Sie können bargeldlos bezahlen.", "Sie erhalten die Rechnung, die bargeldlos Sie bezahlen können.", "Sie erhalten eine Rechnung, die Sie bargeldlos bezahlen können.", "Sie erhalten eine Rechnung, die Sie bezahlen können bargeldlos."]
+  accepted: ["Sie erhalten eine Rechnung, die Sie bargeldlos bezahlen können."]
+- prompt: "Hast du mit deiner Schwester über deine Probleme gesprochen? – Nein, ich habe mit ihr ______ nicht gesprochen."
+  options: ["über das", "über die", "darüber", "worüber"]
+  accepted: ["darüber"]
+- prompt: "______ ist dieses Geschenk? – Es ist für meine Mutter."
+  options: ["Für wer", "Für wem", "Für wen", "Für was"]
+  accepted: ["Für wen"]
+- prompt: "Ich besitze einen Computer, aber mein Freund hat ______."
+  options: ["keins", "eins", "keinen", "keiner"]
+  accepted: ["keinen"]
+- prompt: "Wir gratulieren ______ Kollegin zum Geburtstag."
+  options: ["unsere", "unserer", "unser", "unseren"]
+  accepted: ["unserer"]
+- prompt: "Welcher Satz ist korrekt?"
+  options: ["Ich danke Ihnen für das schöne Geschenk.", "Ich danke  Sie für das schöne Geschenk.", "Ich danke  für Sie für das schöne Geschenk.", "Ich danke  mich für das schöne Geschenk."]
+  accepted: ["Ich danke Ihnen für das schöne Geschenk."]
+- prompt: "Er stellt das Radio ______ Schreibtisch."
+  options: ["an den", "auf den", "auf dem", "an dem"]
+  accepted: ["auf den"]
+- prompt: "Hast du den ganzen Abend vor dem Fernseher ______?"
+  options: ["gesitzt", "gesetzt", "gesessen", "saß"]
+  accepted: ["gesessen"]

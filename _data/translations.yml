@@ -91,9 +91,9 @@ invitation:
   en: Tell us what you want to use German for. We’ll help you find a course that fits.
   ru: Расскажите, для чего вам нужен немецкий, и мы поможем выбрать подходящий курс.
 quizTitle:
-  de: Deutschtest A1
-  en: A1 German test
-  ru: Тест по немецкому A1
+  de: Deutschtest LEVEL
+  en: LEVEL German test
+  ru: Тест по немецкому LEVEL
 quizInstructions:
   de: Wähle eine Antwort pro Frage. Am Ende siehst du deine Punkte und die Lösungen.
   en: Choose one answer per question. You’ll see your score and the answers at the end.
@@ -150,3 +150,35 @@ enableScript:
   de: Bitte aktiviere JavaScript für diesen Test.
   en: Please enable JavaScript to take the test.
   ru: Включите JavaScript в браузере, чтобы пройти тест.
+nickname:
+  de: Name oder Spitzname
+  en: Name or nickname
+  ru: Имя или псевдоним
+localOnly:
+  de: Dein Name und deine Antworten bleiben in diesem Tab.
+  en: Your name and answers stay in this tab.
+  ru: Имя и ответы сохраняются только в этой вкладке.
+skip:
+  de: Frage überspringen
+  en: Skip this question
+  ru: Пропустить вопрос
+skipped:
+  de: Übersprungen
+  en: Skipped
+  ru: Вопрос пропущен
+coffeeNote:
+  de: Man kann jemanden „auf einen Kaffee“ oder „zu einem Kaffee“ einladen.
+  en: Both “auf einen Kaffee” and “zu einem Kaffee” can be used to invite someone for coffee.
+  ru: В приглашении на кофе подходят оба выражения — «auf einen Kaffee» и «zu einem Kaffee».
+reportNote:
+  de: „Stärke“ steht im Konjunktiv I der indirekten Rede. Im Alltag ist auch der Indikativ „stärkt“ üblich.
+  en: “Stärke” uses the subjunctive for reported speech. The indicative “stärkt” is also common in conversation.
+  ru: «Stärke» — форма Konjunktiv I для косвенной речи. В разговорной речи здесь употребляют и «stärkt».
+filmNote:
+  de: „Von dem Film“ und „über den Film“ sind beide möglich. „Von“ verlangt den Dativ, „über“ hier den Akkusativ.
+  en: Both phrases work. “Von” takes the dative, while “über” takes the accusative here.
+  ru: Здесь возможны оба варианта. После «von» нужен дательный падеж, после «über» в этой фразе — винительный.
+visitNote:
+  de: „Auf Ihren Besuch“ betont die Vorfreude, „über Ihren Besuch“ die Freude über den Besuch selbst.
+  en: “Auf Ihren Besuch” refers to looking forward to the visit, “über Ihren Besuch” to being glad about the visit itself.
+  ru: «Auf Ihren Besuch» означает, что визита ждали с радостью. «Über Ihren Besuch» выражает радость по поводу самого визита.

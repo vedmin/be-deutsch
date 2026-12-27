@@ -1,0 +1,80 @@
+# One point per item. Answers inferred from German usage, not exported from Google.
+- prompt: "Wir werden noch ______ diskutieren, ob die Abgabefrist verlängert werden muss."
+  options: ["darum", "davon", "darüber", "dagegen"]
+  accepted: ["darüber"]
+- prompt: "Jeder braucht Menschen, ______ Hilfe er sich verlassen kann."
+  options: ["auf derer", "auf deren", "auf seine", "auf dem"]
+  accepted: ["auf deren"]
+- prompt: "Mein Computer arbeitet zu langsam. Ich ärgere mich über den zu langsam ______ Computer."
+  options: ["arbeitete", "gearbeiteten", "arbeitet", "arbeitenden"]
+  accepted: ["arbeitenden"]
+- prompt: "Sie ist ______ der Qualität des Produktes überzeugt."
+  options: ["von", "über", "mit", "nach"]
+  accepted: ["von"]
+- prompt: "Es ______ am Wetter, dass der Ausflug abgesagt wurde."
+  options: ["dank", "lag", "häng", "warnte"]
+  accepted: ["lag"]
+- prompt: "Die Mutter sorgt sich ______ die Gesundheit ihres Kindes."
+  options: ["auf", "über", "um", "für"]
+  accepted: ["um"]
+- prompt: "Wenn sie einen Führerschein hätte, ______ sie Auto fahren."
+  options: ["dürfte", "darf", "durfte", "dürfe"]
+  accepted: ["dürfte"]
+- prompt: "Ich lasse meine Jacke reinigen; danach ziehe ich die ______ Jacke wieder an."
+  options: ["reine", "gereinte", "gereinigte", "reinigende"]
+  accepted: ["gereinigte"]
+- prompt: "In dem Wald bin ich ______ begegnet."
+  options: ["keinem Menschen", "kein Mensch", "keinen Mensch", "keine Menschen"]
+  accepted: ["keinem Menschen"]
+- prompt: "Kennst du ______ dieser Frau?"
+  options: ["der Name", "den Namen", "die Name", "den Name"]
+  accepted: ["den Namen"]
+- prompt: "Diese Blumen müssen abends ______."
+  options: ["gegossen werden", "gießen werden", "gegießen werden", "werden gegossen."]
+  accepted: ["gegossen werden"]
+- prompt: "Hast du schon einen Studienplatz bekommen? – Nein, ich habe ______."
+  options: ["keinen Studienplatz nicht bekommen.", "noch keinen Studienplatz bekommen.", "nicht mehr Studienplatz bekommen.", "nicht einen Studienplatz noch bekommen."]
+  accepted: ["noch keinen Studienplatz bekommen."]
+- prompt: "Immer mehr Menschen entscheiden sich ______ eine gesunde Ernährung."
+  options: ["auf", "über", "für", "um"]
+  accepted: ["für"]
+- prompt: "Anders ist Vegetarier; er isst ______."
+  options: ["weder Fisch noch Fleisch", "zwar Fleisch und Fisch", "keinen Fisch aber zwar Fleisch", "nicht nur Fleisch sondern auch Fisch"]
+  accepted: ["weder Fisch noch Fleisch"]
+- prompt: "Sie hat den Zug verpasst. ______ ist sie zu spät zur Arbeit gekommen."
+  options: ["Trotzdem", "Dorthin", "Deshalb", "Denn"]
+  accepted: ["Deshalb"]
+- prompt: "Claudia hat keine Verständigungsprobleme in Kanada. Sie spricht ______ Englisch ______ Französisch."
+  options: ["weder……… noch", "zwar ……… aber", "sowohl ________als auch", "sowohl ________sondern"]
+  accepted: ["sowohl ________als auch"]
+  optional: true
+- prompt: "Am Gartentor hängt ein Schild mit einer Warnung ______ dem Hund."
+  options: ["um", "vor", "nach", "für"]
+  accepted: ["vor"]
+- prompt: "Die Familie, ______ das große Haus gehört, hat vier Kinder."
+  options: ["der", "die", "deren", "denen"]
+  accepted: ["der"]
+- prompt: "Sie rufen leider ______ unserer Sprechzeiten an. Sie können uns zwischen 8:00 und 12:00 Uhr telefonisch erreichen."
+  options: ["binnen", "innerhalb", "außerhalb", "während"]
+  accepted: ["außerhalb"]
+- prompt: "______ ihres zehnten Hochzeittages haben sie eine Weltreise gemacht."
+  options: ["Einschließlich", "Anlässlich", "Zufolge", "Laut"]
+  accepted: ["Anlässlich"]
+  optional: true
+- prompt: "Die Situation hat ihn sehr geärgert und er hat ______ Wut einen bösen Brief geschrieben."
+  options: ["aus", "vor", "für", "bei"]
+  accepted: ["aus"]
+- prompt: "Ich bin schon sehr gespannt ______ das Ergebnis meines Tests."
+  options: ["um", "über", "auf", "an"]
+  accepted: ["auf"]
+  optional: true
+- prompt: "Während meines Studiums hatte ich nicht viel Geld. Aber wenn ich damals viel Geld ______, wäre ich viel gereist."
+  options: ["hätte", "gehabt hätte", "gehabt habe", "gehabt hatte"]
+  accepted: ["gehabt hätte"]
+- prompt: "Wir haben die Nachbarn, ______ Kinder so nett sind, auch eingeladen."
+  options: ["deren", "dessen", "derer", "denen"]
+  accepted: ["deren"]
+- prompt: "Der Arzt sagt, Sport ______ unser Immunsystem und das Herz-Kreislaufsystem."
+  options: ["stärkte", "stärken", "stärkt", "stärke"]
+  accepted: ["stärkt", "stärke"]
+  note: reportNote

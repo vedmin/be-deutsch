@@ -1,0 +1,80 @@
+# One point per item. Answers inferred from German usage, not exported from Google.
+- prompt: "Alle Straßen waren heute so stark ______. Deswegen bin ich zu spät gekommen."
+  options: ["verfahren", "befahren", "überfahren", "erfahren"]
+  accepted: ["befahren"]
+- prompt: "Nachdem sie sich getrennt hatten, hat sie alle Fotos von ihm ______."
+  options: ["zerschneiden", "zerschneidet", "zerschnitten", "zerschnitt"]
+  accepted: ["zerschnitten"]
+- prompt: "______ der fehlenden finanziellen Mittel beschloss er sein Studium abzubrechen."
+  options: ["Inmitten", "Angesichts", "Anhand", "Mittels"]
+  accepted: ["Angesichts"]
+- prompt: "Alle warten ungeduldig ______ der Vorlesung."
+  options: ["über das Ende", "auf das Ende", "auf die Ende", "für das Ende"]
+  accepted: ["auf das Ende"]
+- prompt: "Der Politiker versuchte, ______ alle Fragen der Journalisten zu antworten."
+  options: ["an", "über", "auf", "zu"]
+  accepted: ["auf"]
+  optional: true
+- prompt: "Welcher Satz ist korrekt?"
+  options: ["Die Eltern gratulieren der Studentin zu dem bestandenen Examen.", "Die Eltern gratulieren die Studentin zu dem bestandenen Examen.", "Die Eltern gratulieren die Studentin mit dem bestandenen Examen.", "Die Eltern gratulieren der Studentin mit dem bestandenen Examen."]
+  accepted: ["Die Eltern gratulieren der Studentin zu dem bestandenen Examen."]
+- prompt: "Das Wetter im Urlaub ______ unseren Erwartungen; jeden Tag schien die Sonne."
+  options: ["versprach", "sprach", "entsprach", "besprach"]
+  accepted: ["entsprach"]
+- prompt: "Sie kann sehr gut kochen. Die Mutter hat ihr das Kochen ______."
+  options: ["gebracht", "mitgebracht", "beigebracht", "verbracht"]
+  accepted: ["beigebracht"]
+- prompt: "Sind Sie auch ______ Film enttäuscht?"
+  options: ["über den", "von dem", "an dem", "bei dem"]
+  accepted: ["über den", "von dem"]
+  optional: true
+  note: filmNote
+- prompt: "Wir rechnen nicht ______, dass er heute kommt."
+  options: ["davon", "darüber", "damit", "daran"]
+  accepted: ["damit"]
+- prompt: "Laut deutscher Redewendung, wenn jemand ein bisschen verrückt ist, hat er..."
+  options: ["einen Hund", "einen Vogel", "ein Huhn", "einen Schmetterling"]
+  accepted: ["einen Vogel"]
+- prompt: "Seit Jahren leidet er ______ dieser schweren Erkrankung."
+  options: ["durch", "auf", "über", "an"]
+  accepted: ["an"]
+- prompt: "Alex muss sich besser ______ Studium konzentrieren."
+  options: ["auf sein", "auf seines", "an seinem", "an sein"]
+  accepted: ["auf sein"]
+- prompt: "Wir wenden uns ______ diese unberechtigte Anklage."
+  options: ["von", "an", "gegen", "gegenüber"]
+  accepted: ["gegen"]
+- prompt: "Schön, dass Sie da sind. Ich habe mich ______ Besuch sehr gefreut."
+  options: ["auf Ihren", "auf Ihr", "über Ihren", "auf Ihre"]
+  accepted: ["auf Ihren", "über Ihren"]
+  note: visitNote
+- prompt: "Bei Dunkelheit und Regen muss man besonders ______ fahren."
+  options: ["fahrlässig", "umsichtig", "sorglos", "unbesonnen"]
+  accepted: ["umsichtig"]
+- prompt: "Das ist die Firma, ______ ich nach Deutschland gekommen bin."
+  options: ["meinetwegen", "deinetwegen", "ihretwegen", "derentwegen"]
+  accepted: ["derentwegen"]
+- prompt: "Verkehrsbericht: Gestern sind viele Pkws in einen Schneesturm ______."
+  options: ["geraten", "abgereist", "gefallen", "gegangen"]
+  accepted: ["geraten"]
+- prompt: "Der Umwelt ______ verzichten viele Menschen auf die Nutzung von Plastiktüten."
+  options: ["zufolge", "zuliebe", "aufgrund", "fern"]
+  accepted: ["zuliebe"]
+- prompt: "Trotz der hohen Preise gehen viele Leute in dieses Restaurant. Welcher der vier Sätze hat die gleiche Bedeutung?"
+  options: ["Viele Menschen gehen in dieses Restaurant, obwohl die Preise dort hoch sind.", "Viele Menschen gehen in dieses Restaurant, weil die Preise dort hoch sind.", "Viele Menschen gehen in dieses Restaurant, dafür sind die Preise dort hoch.", "Viele Menschen gehen in dieses Restaurant, trotzdem sind die Preise dort hoch."]
+  accepted: ["Viele Menschen gehen in dieses Restaurant, obwohl die Preise dort hoch sind."]
+- prompt: "______ ausreichender Kenntnisse konnte er die Prüfung nicht bestehen."
+  options: ["Vermöge", "Dank", "Mangels", "Aufgrund"]
+  accepted: ["Mangels"]
+- prompt: "______ eines Wörterbuches wies ich ihm seinen Fehler nach."
+  options: ["Anstelle", "Wegen", "Mit", "Anhand"]
+  accepted: ["Anhand"]
+- prompt: "Welcher Satz ist korrekt?"
+  options: ["Als Alex zum ersten Mal nach Deutschland kam, konnte er kein Wort Deutsch.", "Wenn Alex zum ersten Mal nach Deutschland kam, konnte er kein Wort Deutsch.", "Nachdem Alex zum ersten Mal nach Deutschland kam, konnte er kein Wort Deutsch.", "Seitdem Alex zum ersten Mal nach Deutschland kam, konnte er kein Wort Deutsch."]
+  accepted: ["Als Alex zum ersten Mal nach Deutschland kam, konnte er kein Wort Deutsch."]
+- prompt: "Ohne deinen Bruder hätte ich diese schwierige Aufgabe nicht ______."
+  options: ["ausgelöst", "gelöscht", "gelöst", "abgelöst"]
+  accepted: ["gelöst"]
+- prompt: "Das Hauptgericht war vorzüglich, ______ waren wir sehr zufrieden."
+  options: ["trotzdem", "dennoch", "insofern", "allerdings"]
+  accepted: ["insofern"]

@@ -632,7 +632,7 @@ body {
   .school-footer { gap:16px; font-size:13px; }
 }
 
-// A1 placement test
+// Placement tests
 .quiz {
   max-width:760px;
   margin:auto;
@@ -679,4 +679,26 @@ body {
     .quiz-track { margin-bottom:18px; }
     .quiz-actions { margin-top:18px; }
   }
+}
+
+.quiz {
+  #identity {
+    display:grid;
+    grid-template-columns:auto 1fr;
+    align-items:center;
+    gap:6px 16px;
+    label { padding:0; border:0; font-size:16px; font-weight:600; }
+    input { width:100%; min-width:0; max-width:320px; border:1px solid #9db4c0; padding:7px 12px; border-radius:7px; scroll-margin-top:70px; }
+    small { grid-column:2; color:#53687a; font-size:14px; }
+    @media (max-width:600px) {
+      grid-template-columns:1fr;
+      small { grid-column:1; }
+    }
+  }
+  .answers.long-answers { grid-template-columns:1fr; }
+  .skip { width:fit-content; padding:10px 0; border:0; color:#435f72; font-size:16px; }
+  .skip:has(:checked) { background:none; box-shadow:none; color:$green; }
+  .unanswered b.wrong, li:not(.unanswered) .skipped { display:none; }
+  .skipped { color:#785114; }
+  .quiz-track { gap:3px; }
 }

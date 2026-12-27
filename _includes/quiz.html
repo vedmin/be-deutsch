@@ -1,12 +1,20 @@
 {% assign lang = page.lang %}
 {% assign text = site.data.translations %}
-{% assign questions = site.data.a1 %}
+{% assign questions = site.data[page.quiz] %}
 {% assign base = site.data.languages[lang].url_part | default: '/' | relative_url %}
-<section class="quiz">
-  <h1>{{ text.quizTitle[lang] }}</h1>
+{% assign level = page.quiz | upcase %}
+<section class="quiz" data-level="{{ page.quiz }}">
+  <h1>{{ text.quizTitle[lang] | replace: "LEVEL", level }}</h1>
   <noscript>{{ text.enableScript[lang] }}</noscript>
   <div id="attempt" hidden>
     <p>{{ text.quizInstructions[lang] }}</p>
+    {% if page.quiz == 'a2' or page.quiz == 'b1' or page.quiz == 'b2' %}
+      <div id="identity">
+        <label for="nickname">{{ text.nickname[lang] }}</label>
+        <input id="nickname" type="text" maxlength="60" required autocomplete="off" aria-describedby="local-only">
+        <small id="local-only">{{ text.localOnly[lang] }}</small>
+      </div>
+    {% endif %}
     <div class="quiz-position" tabindex="-1" aria-live="polite">
       {{ text.question[lang] }} <span id="current">1</span> {{ text.outOf[lang] }} {{ questions.size }}
     </div>
@@ -17,7 +25,7 @@
       {% assign number = forloop.index %}
       <fieldset lang="de" hidden>
         <legend>{{ item.prompt | escape }}</legend>
-        <div class="answers">
+        <div class="answers{% if item.options.first.size > 40 %} long-answers{% endif %}">
           {% for option in item.options %}
             <label>
               <input type="radio" name="q{{ number }}" value="{{ option | escape }}" {% if item.accepted contains option %}data-correct{% endif %}>
@@ -25,6 +33,9 @@
             </label>
           {% endfor %}
         </div>
+        {% if item.optional %}
+          <label class="skip" lang="{{ lang }}"><input type="radio" name="q{{ number }}" value=""> {{ text.skip[lang] }}</label>
+        {% endif %}
       </fieldset>
     {% endfor %}
     <div class="quiz-actions">
@@ -33,7 +44,7 @@
     </div>
   </div>
   <div id="result" hidden>
-    <h2 tabindex="-1">{{ text.score[lang] }} <strong id="points"></strong> {{ text.outOf[lang] }} {{ questions.size }}</h2>
+    <h2 tabindex="-1"><span id="student"></span>{{ text.score[lang] }} <strong id="points"></strong> {{ text.outOf[lang] }} {{ questions.size }}</h2>
     <div class="quiz-actions">
       <button type="button" class="action secondary" id="retry">{{ text.retry[lang] }}</button>
       <a class="action" href="{{ base }}Kurse/">{{ text.choose[lang] }}</a>
@@ -43,7 +54,7 @@
       {% for item in questions %}
         <li>
           <strong lang="de">{{ item.prompt | escape }}</strong>
-          <div><b class="right">✓ {{ text.correct[lang] }}</b><b class="wrong">✗ {{ text.incorrect[lang] }}</b> <span lang="de"></span></div>
+          <div><b class="right">✓ {{ text.correct[lang] }}</b><b class="wrong">✗ {{ text.incorrect[lang] }}</b> <span lang="de"></span><b class="skipped">{{ text.skipped[lang] }}</b></div>
           <div class="wrong">{{ text.solution[lang] }} <strong lang="de">{{ item.accepted | join: ' / ' | escape }}</strong></div>
           {% if item.note %}<div>{{ text[item.note][lang] }}</div>{% endif %}
         </li>
@@ -51,4 +62,4 @@
     </ol>
   </div>
 </section>
-<script defer src="{{ '/assets/js/a1.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/quiz.js' | relative_url }}"></script>

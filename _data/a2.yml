@@ -1,0 +1,63 @@
+# One point per item. Answers inferred from German usage, not exported from Google.
+- prompt: "Mein Auto ist kaputt. Ich fahre ______ Bus nach Hause."
+  options: ["auf dem", "mit dem", "mit das", "in der"]
+  accepted: ["mit dem"]
+- prompt: "Seit wann bist du in Deutschland? – Seit ______."
+  options: ["einer Jahr.", "ein Jahr.", "einem Jahr.", "einen Jahr."]
+  accepted: ["einem Jahr."]
+- prompt: "Wie viel hast du für ______ (Haus) bezahlt? Es sieht toll aus."
+  options: ["das Haus", "dem Haus", "einen Haus", "diesen Haus"]
+  accepted: ["das Haus"]
+- prompt: "Was suchen Sie? Kann ich ______ helfen?"
+  options: ["dir", "Sie", "euch", "Ihnen"]
+  accepted: ["Ihnen"]
+- prompt: "Haben Sie Frau Müller schon angerufen? – Ja, ich habe ______ (Frau Müller) schon angerufen."
+  options: ["ihr", "sie", "Ihnen", "ihrer"]
+  accepted: ["sie"]
+- prompt: "Anna und Max waren gestern im Kino. – Und, hat ______ der Film gefallen?"
+  options: ["ihnen", "sie", "uns", "dir"]
+  accepted: ["ihnen"]
+- prompt: "Welcher Satz ist korrekt?"
+  options: ["Alex kommt nach Karlsruhe, weil er dort will studieren.", "Alex kommt nach Karlsruhe, weil dort er will studieren.", "Alex kommt nach Karlsruhe, weil er dort studieren will.", "Alex kommt nach Karlsruhe, weil er dort studieren wollen."]
+  accepted: ["Alex kommt nach Karlsruhe, weil er dort studieren will."]
+- prompt: "Silvia wohnt jetzt in Köln, ______ sie arbeitet dort bei einer Firma."
+  options: ["weil", "denn", "deswegen", "darum"]
+  accepted: ["denn"]
+- prompt: "Wann haben Sie Geburtstag? – Am ______ (21.07.)"
+  options: ["einundzwanzigsten siebten.", "ein und zwanzig siebten.", "einundzwanzigste siebte.", "der einundzwanzigsten siebten."]
+  accepted: ["einundzwanzigsten siebten."]
+- prompt: "Ich helfe dir beim Aufräumen. Wohin soll ich die Gläser ______?"
+  options: ["stehen", "stellen", "lassen", "vorstellen"]
+  accepted: ["stellen"]
+- prompt: "Wo ist unser Hund? – Er ______ vor der Tür."
+  options: ["setzt sich", "stellt", "sitzt", "legt sich"]
+  accepted: ["sitzt"]
+- prompt: "Wir sind neu in diesem Haus. Wir möchten uns morgen den Nachbarn ______."
+  options: ["vorzustellen.", "verstehen.", "vorstellen.", "vor zu stellen"]
+  accepted: ["vorstellen."]
+- prompt: "Gefällt dir das Geschenk nicht? - ______."
+  options: ["Nein, es ist wunderschön.", "Doch, es gefällt mir sehr.", "Ja, es gefällt mir sehr gut.", "Ja, es freut mich."]
+  accepted: ["Doch, es gefällt mir sehr."]
+- prompt: "Kannst du mir bitte mit dem Referat helfen? – Ja, gerne. Ich gehe morgen früh ______ Bibliothek. Du kannst mit mir gehen."
+  options: ["ins", "in die", "in der", "in das"]
+  accepted: ["in die"]
+- prompt: "Entschuldigung, wissen Sie, ______? – Ja, um 9:30."
+  options: ["wann beginnt morgen der Unterricht", "wann der Unterricht morgen beginnt", "wann morgen beginnt der Unterricht", "wann der Unterricht beginnt morgen"]
+  accepted: ["wann der Unterricht morgen beginnt"]
+- prompt: "Was denken Sie über das Restaurant? – Ich war schon oft in dem Restaurant und ich finde, dass ______."
+  options: ["das Essen sehr gut dort schmeckt.", "das Essen schmeckt sehr gut dort.", "das es schmeckt sehr gut dort das Essen.", "das Essen sehr gut dort zu schmecken."]
+  accepted: ["das Essen sehr gut dort schmeckt."]
+- prompt: "Was kochen wir heute Abend? – Wir kochen eine ______ ukrainische Suppe „Borschtsch“."
+  options: ["traditionell", "traditionelle", "traditionellen", "traditioneller"]
+  accepted: ["traditionelle"]
+- prompt: "Kannst du bitte unserem neuen Mitarbeiter die Räume zeigen? – Ja natürlich, ich zeige ______ gerne."
+  options: ["sie ihm", "ihm sie", "sie er", "ihm es"]
+  accepted: ["sie ihm"]
+- prompt: "Kennst du ______, der mir bei dem Umzug helfen kann?"
+  options: ["man", "welcher", "jemanden", "jeder"]
+  accepted: ["jemanden"]
+  optional: true
+- prompt: "Es ist zu kalt. ______ Sie bitte das Fenster zumachen? – Ja natürlich, kein Problem."
+  options: ["Sollen", "Könnten", "Kann", "Soll"]
+  accepted: ["Könnten"]
+  optional: true
